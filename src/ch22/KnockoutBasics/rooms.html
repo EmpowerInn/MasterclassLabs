@@ -1,0 +1,19 @@
+<script
+  src="https://cdnjs.cloudflare.com/ajax/libs/knockout/3.5.1/knockout-min.js">
+</script>
+<ul data-bind="foreach: rooms">
+  <li>
+    <span data-bind="text: id"></span>
+    <button data-bind="click: $parent.reserve, enable: available">
+      Reserve
+    </button>
+  </li>
+</ul>
+<script>
+ function Room(id) { this.id = id; this.available = ko.observable(true); }
+ const vm = {
+   rooms: ko.observableArray([new Room(101), new Room(102)]),
+   reserve: room => room.available(false)
+ };
+ ko.applyBindings(vm);
+</script>

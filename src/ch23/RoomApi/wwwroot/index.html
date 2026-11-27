@@ -1,0 +1,13 @@
+<script
+  src="https://cdnjs.cloudflare.com/ajax/libs/knockout/3.5.1/knockout-min.js">
+</script>
+<ul data-bind="foreach: rooms"><li data-bind="text: id"></li></ul>
+<p data-bind="text: error"></p>
+<script>
+ const vm = { rooms: ko.observableArray([]), error: ko.observable('') };
+ ko.applyBindings(vm);
+ fetch('/api/rooms').then(r => {
+   if (!r.ok) throw Error('Request failed');
+   return r.json();
+ }).then(data => vm.rooms(data)).catch(e => vm.error(e.message));
+</script>

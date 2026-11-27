@@ -1,0 +1,14 @@
+<ul id="rooms">
+  <li><button data-room="101">Reserve 101</button></li>
+  <li><button data-room="102">Reserve 102</button></li>
+</ul>
+<p id="status" aria-live="polite"></p>
+<script>
+  document.querySelector('#rooms').addEventListener('click', e => {
+    const button = e.target.closest('button[data-room]');
+    if (!button) return;
+    button.disabled = true;
+    document.querySelector('#status').textContent =
+      `Room ${button.dataset.room} reserved`;
+  });
+</script>

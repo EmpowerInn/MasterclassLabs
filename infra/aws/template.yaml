@@ -1,0 +1,12 @@
+# template.yaml
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Resources:
+  QuoteFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      Handler: QuoteLambda::QuoteLambda.Function::FunctionHandler
+      Runtime: dotnet10
+      CodeUri: ../../src/ch41/QuoteLambda/
+      MemorySize: 512
+      Timeout: 15

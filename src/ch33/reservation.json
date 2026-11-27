@@ -1,0 +1,8 @@
+{
+  "id": "RES-1001",
+  "hotelId": "HOTEL-001",
+  "guestId": "GUEST-5001",
+  "rooms": [{"roomId": "ROOM-101"}],
+  "status": "Confirmed",
+  "totalCents": 125000
+}

@@ -1,0 +1,6 @@
+<p id="quote"></p>
+<script>
+ const reservation = { nights: 2, rate: 120 };
+ function total({ nights, rate }) { return nights * rate; }
+ document.querySelector('#quote').textContent = total(reservation);
+</script>

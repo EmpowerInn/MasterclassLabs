@@ -1,0 +1,79 @@
+<Solution>
+  <Folder Name="/Foundations and algorithms/">
+    <Project Path="src/ch02/HotelQuoteLab/HotelQuoteLab.csproj" />
+    <Project Path="src/ch03/ReservationOverlapLab/ReservationOverlapLab.csproj" />
+    <Project Path="src/ch04/CheapestRoomLab/CheapestRoomLab.csproj" />
+    <Project Path="src/ch05/BubbleSortLab/BubbleSortLab.csproj" />
+    <Project Path="src/ch06/MergeSortLab/MergeSortLab.csproj" />
+    <Project Path="src/ch07/FizzBuzzLab/FizzBuzzLab.csproj" />
+    <Project Path="src/ch08/HashMapLab/HashMapLab.csproj" />
+    <Project Path="src/ch09/TwoPointersLab/TwoPointersLab.csproj" />
+    <Project Path="src/ch10/SlidingWindowLab/SlidingWindowLab.csproj" />
+    <Project Path="src/ch11/BinarySearchLab/BinarySearchLab.csproj" />
+    <Project Path="src/ch12/GraphTraversalLab/GraphTraversalLab.csproj" />
+    <Project Path="src/ch13/DynamicProgrammingLab/DynamicProgrammingLab.csproj" />
+    <Project Path="src/ch15/ComplexityLab/ComplexityLab.csproj" />
+    <Project Path="src/ch16/RoomInventoryLab/RoomInventoryLab.csproj" />
+  </Folder>
+  <Folder Name="/Web and APIs/">
+    <Project Path="src/ch23/RoomApi/RoomApi.csproj" />
+    <Project Path="src/ch39/StatelessApiLab/StatelessApiLab.csproj" />
+    <Project Path="src/ch39/StatefulApiLab/StatefulApiLab.csproj" />
+  </Folder>
+  <Folder Name="/Debugging and engineering/">
+    <Project Path="src/ch27/DebugLab/DebugLab.csproj" />
+    <Project Path="src/ch27/DebugLabFixed/DebugLabFixed.csproj" />
+    <Project Path="src/ch34/AlgorithmLab/AlgorithmLab.csproj" />
+  </Folder>
+  <Folder Name="/Design patterns and SOLID/">
+    <Project Path="src/ch37/FactoryMethodLab/FactoryMethodLab.csproj" />
+    <Project Path="src/ch37/AbstractFactoryLab/AbstractFactoryLab.csproj" />
+    <Project Path="src/ch37/BuilderLab/BuilderLab.csproj" />
+    <Project Path="src/ch37/PrototypeLab/PrototypeLab.csproj" />
+    <Project Path="src/ch37/SingletonLab/SingletonLab.csproj" />
+    <Project Path="src/ch37/AdapterLab/AdapterLab.csproj" />
+    <Project Path="src/ch37/BridgeLab/BridgeLab.csproj" />
+    <Project Path="src/ch37/CompositeLab/CompositeLab.csproj" />
+    <Project Path="src/ch37/DecoratorLab/DecoratorLab.csproj" />
+    <Project Path="src/ch37/FacadeLab/FacadeLab.csproj" />
+    <Project Path="src/ch37/FlyweightLab/FlyweightLab.csproj" />
+    <Project Path="src/ch37/ProxyLab/ProxyLab.csproj" />
+    <Project Path="src/ch37/ChainOfResponsibilityLab/ChainOfResponsibilityLab.csproj" />
+    <Project Path="src/ch37/CommandLab/CommandLab.csproj" />
+    <Project Path="src/ch37/InterpreterLab/InterpreterLab.csproj" />
+    <Project Path="src/ch37/IteratorLab/IteratorLab.csproj" />
+    <Project Path="src/ch37/MediatorLab/MediatorLab.csproj" />
+    <Project Path="src/ch37/MementoLab/MementoLab.csproj" />
+    <Project Path="src/ch37/ObserverLab/ObserverLab.csproj" />
+    <Project Path="src/ch37/StateLab/StateLab.csproj" />
+    <Project Path="src/ch37/StrategyLab/StrategyLab.csproj" />
+    <Project Path="src/ch37/TemplateMethodLab/TemplateMethodLab.csproj" />
+    <Project Path="src/ch37/VisitorLab/VisitorLab.csproj" />
+    <Project Path="src/ch38/SolidSrpLab/SolidSrpLab.csproj" />
+    <Project Path="src/ch38/SolidOcpLab/SolidOcpLab.csproj" />
+    <Project Path="src/ch38/SolidLspLab/SolidLspLab.csproj" />
+    <Project Path="src/ch38/SolidIspLab/SolidIspLab.csproj" />
+    <Project Path="src/ch38/SolidDipLab/SolidDipLab.csproj" />
+  </Folder>
+  <Folder Name="/Microsoft Azure/">
+    <Project Path="src/ch40/HotelFunctions/HotelFunctions.csproj" />
+    <Project Path="src/ch40/ReservationSender/ReservationSender.csproj" />
+    <Project Path="src/ch40/BlobLab/BlobLab.csproj" />
+    <Project Path="src/ch40/AzureSqlLab/AzureSqlLab.csproj" />
+    <Project Path="src/ch40/KeyVaultLab/KeyVaultLab.csproj" />
+  </Folder>
+  <Folder Name="/Amazon Web Services/">
+    <Project Path="src/ch41/S3Lab/S3Lab.csproj" />
+    <Project Path="src/ch41/QuoteLambda/QuoteLambda.csproj" />
+    <Project Path="src/ch41/SqsLab/SqsLab.csproj" />
+    <Project Path="src/ch41/SecretsLab/SecretsLab.csproj" />
+  </Folder>
+  <Folder Name="/Artificial intelligence/">
+    <Project Path="src/ch42/AiLab/AiLab.csproj" />
+    <Project Path="src/ch43/AgentTeamLab/AgentTeamLab.csproj" />
+  </Folder>
+  <Folder Name="/Windows desktop and devices/">
+    <Project Path="src/ch44/HotelWpfLab/HotelWpfLab.csproj" />
+    <Project Path="src/ch45/DeviceSimulatorLab/DeviceSimulatorLab.csproj" />
+  </Folder>
+</Solution>

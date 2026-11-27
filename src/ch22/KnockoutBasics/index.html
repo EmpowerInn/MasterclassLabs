@@ -1,0 +1,10 @@
+<script
+  src="https://cdnjs.cloudflare.com/ajax/libs/knockout/3.5.1/knockout-min.js">
+</script>
+<label>Nights <input type="number" min="1" data-bind="value: nights"></label>
+<p data-bind="text: total"></p>
+<script>
+ const vm = { nights: ko.observable(2) };
+ vm.total = ko.pureComputed(() => Number(vm.nights()) * 120);
+ ko.applyBindings(vm);
+</script>

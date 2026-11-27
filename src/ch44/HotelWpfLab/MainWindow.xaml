@@ -1,0 +1,18 @@
+<Window x:Class="HotelWpfLab.MainWindow"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Title="Hotel Quote" Height="330" Width="440"
+ MinHeight="330" MinWidth="400">
+ <StackPanel Margin="24">
+  <TextBlock Text="Hotel reservation quote"
+             FontSize="22" FontWeight="SemiBold"/>
+  <TextBlock Text="Nights" Margin="0,16,0,4"/>
+  <TextBox Text="{Binding Nights, UpdateSourceTrigger=PropertyChanged}"/>
+  <TextBlock Text="Nightly rate (USD)" Margin="0,12,0,4"/>
+  <TextBox Text="{Binding Rate, UpdateSourceTrigger=PropertyChanged}"/>
+  <Button Content="Calculate" Command="{Binding Calculate}"
+          Margin="0,16,0,0" Padding="8"/>
+  <TextBlock Text="{Binding Result}" Margin="0,16,0,0"
+             TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+ </StackPanel>
+</Window>
